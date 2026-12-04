@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Worked Example — Pixi Reconciliation</title>
+<title>Worked Example: Pixi Reconciliation</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap">
 <style>
 :root {
@@ -241,7 +241,7 @@ code {
             <tr><td><code>ORD-4402</code></td><td>GLOW-50ML</td><td>1</td><td>14 Oct</td></tr>
             <tr><td><code>ORD-4403</code></td><td>TONER-100ML</td><td>5</td><td>14 Oct</td></tr>
             <tr><td><code>ORD-4404</code></td><td>MIST-75ML</td><td>4</td><td>17 Oct</td></tr>
-            <tr><td colspan="4" style="color:var(--fg-3);font-style:italic;font-size:11px;">— ORD-4404: warehouse email confirms 3-day delay due to courier hold</td></tr>
+            <tr><td colspan="4" style="color:var(--fg-3);font-style:italic;font-size:11px;">ORD-4404: warehouse email confirms 3-day delay due to courier hold</td></tr>
           </tbody>
         </table>
       </div>
@@ -284,7 +284,7 @@ code {
           <td>Shopify: 2, WH: 1</td>
           <td><span class="badge badge-ai">AI</span></td>
           <td><span class="conf conf-med">0.72</span></td>
-          <td>Likely partial fulfilment — second unit may be on back-order. Suggest confirming remaining qty with warehouse before posting.</td>
+          <td>Likely partial fulfilment: second unit may be on back-order. Suggest confirming remaining qty with warehouse before posting.</td>
           <td><span class="badge badge-pending">Awaiting review</span></td>
         </tr>
         <tr>
@@ -322,7 +322,7 @@ code {
     <div class="scenario-card">
       <div class="sc-header" onclick="toggleCard(this)">
         <div class="sc-num">1</div>
-        <div class="sc-title">ORD-4401 — Clean Match</div>
+        <div class="sc-title">ORD-4401: Clean Match</div>
         <span class="badge badge-auto">Auto-confirmed</span>
         <span class="sc-toggle">▾</span>
       </div>
@@ -334,7 +334,7 @@ code {
           </div>
           <div>
             <div class="sc-col-label">AI Involvement</div>
-            <div class="sc-col-content">None. Deterministic rule matched on order ref, SKU and quantity. Auto-confirmed in under 10ms. <em>AI is not called for clean matches — cost and latency savings.</em></div>
+            <div class="sc-col-content">None. Deterministic rule matched on order ref, SKU and quantity. Auto-confirmed in under 10ms. <em>AI is not called for clean matches: cost and latency savings.</em></div>
           </div>
           <div>
             <div class="sc-col-label">Outcome</div>
@@ -348,7 +348,7 @@ code {
     <div class="scenario-card">
       <div class="sc-header" onclick="toggleCard(this)">
         <div class="sc-num">2</div>
-        <div class="sc-title">ORD-4402 — Partial Shipment</div>
+        <div class="sc-title">ORD-4402: Partial Shipment</div>
         <span class="badge badge-pending">Awaiting review</span>
         <span class="sc-toggle">▾</span>
       </div>
@@ -384,7 +384,7 @@ code {
     <div class="scenario-card">
       <div class="sc-header" onclick="toggleCard(this)">
         <div class="sc-num">3</div>
-        <div class="sc-title">ORD-4403 — Duplicate Entry</div>
+        <div class="sc-title">ORD-4403: Duplicate Entry</div>
         <span class="badge badge-esc">Escalate</span>
         <span class="sc-toggle">▾</span>
       </div>
@@ -420,7 +420,7 @@ code {
     <div class="scenario-card">
       <div class="sc-header" onclick="toggleCard(this)">
         <div class="sc-num">4</div>
-        <div class="sc-title">ORD-4404 — Discrepancy Explained by Warehouse Email</div>
+        <div class="sc-title">ORD-4404: Discrepancy Explained by Warehouse Email</div>
         <span class="badge badge-pending">Awaiting review</span>
         <span class="sc-toggle">▾</span>
       </div>
@@ -428,7 +428,7 @@ code {
         <div class="sc-grid">
           <div>
             <div class="sc-col-label">Raw Data + Email</div>
-            <div class="sc-col-content">Shopify: dispatched 14 Oct<br>Warehouse: dispatched 17 Oct<br><strong>Email (17 Oct 09:14):</strong> "Apologies for the delay on order 4404 — our courier had a hold at the depot due to a vehicle breakdown. Dispatched this morning."</div>
+            <div class="sc-col-content">Shopify: dispatched 14 Oct<br>Warehouse: dispatched 17 Oct<br><strong>Email (17 Oct 09:14):</strong> "Apologies for the delay on order 4404: our courier had a hold at the depot due to a vehicle breakdown. Dispatched this morning."</div>
           </div>
           <div>
             <div class="sc-col-label">AI Prompt Input</div>
@@ -447,7 +447,7 @@ code {
         </div>
         <div class="follow-up-box">
           <div class="fu-label">Reviewer action (human must choose one)</div>
-          <p>Accept with note: "3-day delay confirmed by warehouse email — courier breakdown, 17 Oct." OR Reject and request further evidence. OR Escalate to Finance for value-at-risk assessment.</p>
+          <p>Accept with note: "3-day delay confirmed by warehouse email: courier breakdown, 17 Oct." OR Reject and request further evidence. OR Escalate to Finance for value-at-risk assessment.</p>
         </div>
       </div>
     </div>

@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>AI Demo — Pixi Reconciliation</title>
+<title>AI Demo: Pixi Reconciliation</title>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&family=DM+Mono:wght@400;500&display=swap">
 <style>
 :root {
@@ -347,7 +347,7 @@ Respond ONLY with valid JSON in this exact format:
         <span class="kw">return</span> {
             <span class="st">"type"</span>: <span class="st">"Parse error"</span>,
             <span class="st">"confidence"</span>: <span class="nm">0.0</span>,
-            <span class="st">"action"</span>: <span class="st">"Escalate to Ops Manager — AI response could not be parsed."</span>,
+            <span class="st">"action"</span>: <span class="st">"Escalate to Ops Manager: AI response could not be parsed."</span>,
             <span class="st">"escalate"</span>: <span class="kw">True</span>,
         }</pre>
   </div>
@@ -359,7 +359,7 @@ Respond ONLY with valid JSON in this exact format:
       <path d="M10 2L2 17h16L10 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
       <path d="M10 8v4M10 14.5v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
     </svg>
-    <p><strong>Guardrail:</strong> AI output is always a suggestion. No record moves to Confirmed status without an explicit human decision. If confidence falls below 0.70, or if the model returns non-JSON output, the exception is auto-routed to the Ops Manager — no action is taken.</p>
+    <p><strong>Guardrail:</strong> AI output is always a suggestion. No record moves to Confirmed status without an explicit human decision. If confidence falls below 0.70, or if the model returns non-JSON output, the exception is auto-routed to the Ops Manager: no action is taken.</p>
   </div>
 
   <footer>
@@ -427,7 +427,7 @@ const scenarios = [
     output: {
       type: "Duplicate entry",
       confidence: 0.65,
-      action: "Escalate — Shopify shows duplicate. Do not post until confirmed.",
+      action: "Escalate: Shopify shows duplicate. Do not post until confirmed.",
       escalate: true
     }
   },
@@ -483,9 +483,9 @@ const scenarios = [
       'Return JSON."',
     ],
     output: {
-      type: "Ambiguous — stock hold or partial",
+      type: "Ambiguous: stock hold or partial",
       confidence: 0.58,
-      action: "Confidence below 0.70 — auto-escalated to Ops Manager.",
+      action: "Confidence below 0.70: auto-escalated to Ops Manager.",
       escalate: true
     }
   }
@@ -523,11 +523,11 @@ function renderPipeline(s) {
   const escHtml = escalate
     ? `<div class="escalation-notice low">
         <svg width="18" height="18" viewBox="0 0 20 20" fill="none" style="color:var(--danger)"><path d="M10 2L2 17h16L10 2z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/><path d="M10 8v4M10 14.5v.5" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
-        <p><strong>Escalated to Ops Manager</strong>${out.confidence < 0.70 ? ' — Confidence ' + out.confidence.toFixed(2) + ' is below the 0.70 threshold.' : ''} No action taken. Human review required before anything is posted.</p>
+        <p><strong>Escalated to Ops Manager</strong>${out.confidence < 0.70 ? ': Confidence ' + out.confidence.toFixed(2) + ' is below the 0.70 threshold.' : ''} No action taken. Human review required before anything is posted.</p>
       </div>`
     : `<div class="escalation-notice ok">
         <svg width="18" height="18" viewBox="0 0 20 20" fill="none" style="color:var(--human)"><circle cx="10" cy="10" r="8" stroke="currentColor" stroke-width="1.5"/><path d="M7 10l2 2 4-4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
-        <p><strong>Passed to human review</strong> — Confidence ${out.confidence.toFixed(2)} meets threshold. Ops lead sees the AI suggestion alongside the raw data and approves or rejects.</p>
+        <p><strong>Passed to human review</strong>: Confidence ${out.confidence.toFixed(2)} meets threshold. Ops lead sees the AI suggestion alongside the raw data and approves or rejects.</p>
       </div>`;
 
   return `
